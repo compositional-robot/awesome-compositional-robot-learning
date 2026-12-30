@@ -530,5 +530,17 @@
     "code": "https://github.com/rvl-lab-utoronto/diffusion-stitching",
     "image": "images/papers/2505.18083.jpg",
     "note": "Studies what lets a diffusion planner stitch short training trajectories into new long-horizon plans, and introduces an architecture that composes skills more robustly in the low-data regime."
+  },
+  {
+    "title": "Compositional Scene-Task Transfer for Multi-Task Multi-Scene Robot Learning",
+    "authors": "Zheda Mai, Ke Zhang, Yifan Li, Qianzhong Chen, Xiao Zeng, Muyuan Lin, Lu Xia, Min Sun, Wei-Lun Chao, Cheng-Hao Kuo",
+    "venue": "arXiv 2026",
+    "year": 2026,
+    "topics": [
+      "modular"
+    ],
+    "paper": "https://arxiv.org/abs/2612.10306",
+    "image": "images/papers/2612.10306.jpg",
+    "note": "CoSTA: additively composes task- and scene-specific LoRA adapters on a frozen vision-language-action backbone to generalize to unseen scene-task pairs and adapt to new scenes from demonstrations of a subset of tasks."
   }
 ]
