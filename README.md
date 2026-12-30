@@ -222,6 +222,11 @@ Each paper is listed under its primary topic, newest first. The [website](https:
 
 ### Modular Architectures
 
+- **Compositional Scene-Task Transfer for Multi-Task Multi-Scene Robot Learning**<br>
+  Zheda Mai, Ke Zhang, Yifan Li, Qianzhong Chen, Xiao Zeng, Muyuan Lin, Lu Xia, Min Sun, Wei-Lun Chao, Cheng-Hao Kuo<br>
+  *arXiv 2026* [[Paper]](https://arxiv.org/abs/2612.10306)<br>
+  CoSTA: additively composes task- and scene-specific LoRA adapters on a frozen vision-language-action backbone to generalize to unseen scene-task pairs and adapt to new scenes from demonstrations of a subset of tasks.
+
 - **SARM2: Multi-Task Stage Aware Reward Modeling for Self Improving Robotic Manipulation**<br>
   Qianzhong Chen, Hau Zheng, Justin Yu, Suning Huang, Jiankai Sun, Ken Goldberg, Chuan Wen, Pieter Abbeel, Yide Shentu, Philipp Wu, Mac Schwager<br>
   *arXiv 2026* [[Paper]](https://arxiv.org/abs/2606.10305) [[Project]](https://qianzhong-chen.github.io/sarm2.github.io/) [[Code]](https://github.com/xdofai/opensarm)<br>
