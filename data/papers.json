@@ -542,5 +542,136 @@
     "paper": "https://arxiv.org/abs/2612.10306",
     "image": "images/papers/2612.10306.jpg",
     "note": "CoSTA: additively composes task- and scene-specific LoRA adapters on a frozen vision-language-action backbone to generalize to unseen scene-task pairs and adapt to new scenes from demonstrations of a subset of tasks."
+  },
+  {
+    "title": "Few-shot Task Learning via Compositional Concept Inference",
+    "authors": "Hanming Ye, Yiding Song, Yilun Du",
+    "venue": "NeurIPS 2026",
+    "year": 2026,
+    "topics": [
+      "constraints",
+      "modality"
+    ],
+    "paper": "https://arxiv.org/abs/2612.06459",
+    "project": "https://compositional-concepts.github.io/",
+    "code": "https://github.com/DozenDucc/compositional-concept-inference",
+    "image": "images/papers/2612.06459.jpg",
+    "note": "COIN: infers unlabeled latent task concepts from a few context demonstrations and additively composes their per-concept diffusion score predictions at inference time to solve unseen concept combinations."
+  },
+  {
+    "title": "Exploration through Splicing",
+    "authors": "Itay Hazan, Lior Wolf",
+    "venue": "arXiv 2026",
+    "year": 2026,
+    "topics": [
+      "time"
+    ],
+    "paper": "https://arxiv.org/abs/2612.06076",
+    "image": "images/papers/2612.06076.jpg",
+    "note": "Training-free operator that joins sampled VLA, world-model or diffusion paths where poses, velocities and gripper states match, searching the resulting seam graph for shorter, higher-success trajectories."
+  },
+  {
+    "title": "Neural Transition Stitching: Offline RL without Deep Value Functions",
+    "authors": "Pranaya Jajoo, Harshit Sikchi",
+    "venue": "arXiv 2026",
+    "year": 2026,
+    "topics": [
+      "time"
+    ],
+    "paper": "https://arxiv.org/abs/2612.47550",
+    "image": "images/papers/2612.47550.jpg",
+    "note": "NTS: discovers factored state slots from a subgoal-conditioned policy's weights, discretizes them into a finite transition graph, and solves exact Bellman equations on the graph to stitch offline trajectories without deep value functions."
+  },
+  {
+    "title": "Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search",
+    "authors": "Itamar Mishani, Mukund Krishnakumar, Oren Salzman, Maxim Likhachev",
+    "venue": "arXiv 2026",
+    "year": 2026,
+    "topics": [
+      "time",
+      "programs"
+    ],
+    "paper": "https://arxiv.org/abs/2612.17692",
+    "project": "https://skill-mosaic.github.io/",
+    "image": "images/papers/2612.17692.jpg",
+    "note": "Decouples skill-graph search from asynchronous physics certification by composing independent generator and connector skills non-sequentially, cutting planning span from horizon length to extension depth for online real-robot replanning."
+  },
+  {
+    "title": "Belief-Based Geometric Policy Composition for Shared Autonomy",
+    "authors": "Kay Pompetzki, Cristiana de Farias, Joao Carvalho, Yaonan Zhu, Yasuhisa Hasegawa, Georgia Chalvatzaki, Jan Peters",
+    "venue": "arXiv 2026",
+    "year": 2026,
+    "topics": [
+      "modality",
+      "constraints"
+    ],
+    "paper": "https://arxiv.org/abs/2612.07790",
+    "project": "https://bagel-robotics.github.io/",
+    "image": "images/papers/2612.07790.jpg",
+    "note": "BAGEL: treats human operator input as both intent evidence and a Riemannian Motion Policy, composing it with belief-weighted autonomous goal policies under formal passivity bounds for shared-autonomy manipulation."
+  },
+  {
+    "title": "AtomBFM: A Humanoid Behavior Foundation Model with Composable and Extensible Control Atoms",
+    "authors": "Chao Yang, Yiqing Sun, Hao Huang, Chong Yu, Zhengquan Mao, Boyang Xing, Tao Chen",
+    "venue": "arXiv 2026",
+    "year": 2026,
+    "topics": [
+      "constraints",
+      "modality"
+    ],
+    "paper": "https://arxiv.org/abs/2612.42238",
+    "image": "images/papers/2612.42238.jpg",
+    "note": "Humanoid behavior foundation model over 30 independently specifiable control atoms that pretrains a whole-body coordination prior and uses reference-free post-training to compose arbitrary target subsets online and extend to new atoms without motion demonstrations."
+  },
+  {
+    "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
+    "authors": "Jingliang Li, Daoyuan Zhu, Jindou Jia, Jiahua Dong, Tuo An, Yuxuan Hu, Yuman Gao, Jianfei Yang",
+    "venue": "arXiv 2026",
+    "year": 2026,
+    "topics": [
+      "programs",
+      "time"
+    ],
+    "paper": "https://arxiv.org/abs/2612.14378",
+    "project": "https://jingliangli.com/DaP/",
+    "image": "images/papers/2612.14378.jpg",
+    "note": "DaP: segments tactile bimanual demonstrations at contact transitions into a directed contact-snippet graph that a coding agent composes and adapts with stereo vision and fingertip force feedback for unseen dexterous tasks without policy training."
+  },
+  {
+    "title": "Learning Reusable Actions from Demonstrations via Sparse Coding",
+    "authors": "Yeonwoo Seo, Jeongsol Kim, Yoojin Oh, Jong Chul Ye",
+    "venue": "arXiv 2026",
+    "year": 2026,
+    "topics": [
+      "modular"
+    ],
+    "paper": "https://arxiv.org/abs/2612.05023",
+    "image": "images/papers/2612.05023.jpg",
+    "note": "Learns an overcomplete dictionary of action-head LoRA adapters from unlabeled demonstrations via K-SVD-style sparse coding, recombining sparse subsets of adapters in parameter space for unseen and chained manipulation tasks."
+  },
+  {
+    "title": "Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion",
+    "authors": "Yoonyoung Cho, Dongjae Moon, Beomjoon Kim",
+    "venue": "arXiv 2026",
+    "year": 2026,
+    "topics": [
+      "modular"
+    ],
+    "paper": "https://arxiv.org/abs/2612.45000",
+    "project": "https://biham2027.github.io/",
+    "image": "images/papers/2612.45000.jpg",
+    "note": "Bi-HAM: uses a terrain-conditioned equivariant router to compose layerwise policy weights from bilaterally shared module banks, cutting humanoid locomotion training samples by 3x and transferring to real-world multi-terrain courses."
+  },
+  {
+    "title": "Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models",
+    "authors": "Zhaoyang Shi, Xin Zhou, Xinzhu Dong, Miao Jin, Wuxuan Gong, Chen Wei, Xiaobo Liu, Jitong Huo, Pengbo Wang, Weiran Xu",
+    "venue": "arXiv 2026",
+    "year": 2026,
+    "topics": [
+      "benchmarks"
+    ],
+    "paper": "https://arxiv.org/abs/2612.30380",
+    "image": "images/papers/2612.30380.jpg",
+    "note": "Four-level diagnostic study showing fine-tuned VLAs fail to recombine individually executable skills due to late stage termination, early activation of upcoming skills and sparse pretraining compositional coverage."
   }
 ]
