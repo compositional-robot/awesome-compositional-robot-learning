@@ -1,0 +1,8 @@
+<svg viewBox="-7 -7 134 134" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .ring { fill: #0D0E10; } .orb { fill: #D4321C; }
+    @media (prefers-color-scheme: dark) { .ring { fill: #F7F6F2; } .orb { fill: #F04B32; } }
+  </style>
+  <path class="ring" d="M60 12 A48 48 0 1 0 108 60 H84 A24 24 0 1 1 60 36 Z"/>
+  <circle class="orb" cx="88" cy="32" r="15"/>
+</svg>
