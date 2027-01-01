@@ -54,6 +54,21 @@ Each paper is listed under its primary topic, newest first. The [website](https:
   *arXiv 2026* [[Paper]](https://arxiv.org/abs/2610.24981) [[Project]](https://dreamcan.github.io/) [[Code]](https://github.com/HeegerGao/DreamCan)<br>
   Plans long-horizon manipulation as a sparse sequence of visual subgoals.
 
+- **Exploration through Splicing**<br>
+  Itay Hazan, Lior Wolf<br>
+  *arXiv 2026* [[Paper]](https://arxiv.org/abs/2612.06076)<br>
+  Training-free operator that joins sampled VLA, world-model or diffusion paths where poses, velocities and gripper states match, searching the resulting seam graph for shorter, higher-success trajectories.
+
+- **Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search**<br>
+  Itamar Mishani, Mukund Krishnakumar, Oren Salzman, Maxim Likhachev<br>
+  *arXiv 2026* [[Paper]](https://arxiv.org/abs/2612.17692) [[Project]](https://skill-mosaic.github.io/)<br>
+  Decouples skill-graph search from asynchronous physics certification by composing independent generator and connector skills non-sequentially, cutting planning span from horizon length to extension depth for online real-robot replanning.
+
+- **Neural Transition Stitching: Offline RL without Deep Value Functions**<br>
+  Pranaya Jajoo, Harshit Sikchi<br>
+  *arXiv 2026* [[Paper]](https://arxiv.org/abs/2612.47550)<br>
+  NTS: discovers factored state slots from a subgoal-conditioned policy's weights, discretizes them into a finite transition graph, and solves exact Bellman equations on the graph to stitch offline trajectories without deep value functions.
+
 - **What Do You Need for Compositional Generalization in Diffusion Planning?**<br>
   Quentin Clark, Florian Shkurti<br>
   *CoRL 2026* [[Paper]](https://arxiv.org/abs/2505.18083) [[Project]](https://rvl.cs.toronto.edu/eqnet_project_page/) [[Code]](https://github.com/rvl-lab-utoronto/diffusion-stitching)<br>
@@ -106,6 +121,11 @@ Each paper is listed under its primary topic, newest first. The [website](https:
 
 ### Composing Modalities & Policies
 
+- **Belief-Based Geometric Policy Composition for Shared Autonomy**<br>
+  Kay Pompetzki, Cristiana de Farias, Joao Carvalho, Yaonan Zhu, Yasuhisa Hasegawa, Georgia Chalvatzaki, Jan Peters<br>
+  *arXiv 2026* [[Paper]](https://arxiv.org/abs/2612.07790) [[Project]](https://bagel-robotics.github.io/)<br>
+  BAGEL: treats human operator input as both intent evidence and a Riemannian Motion Policy, composing it with belief-weighted autonomous goal policies under formal passivity bounds for shared-autonomy manipulation.
+
 - **Compose Your Policies! Improving Diffusion-based or Flow-based Robot Policies via Test-time Distribution-level Composition**<br>
   Jiahang Cao, Yize Huang, Hanzhong Guo, Rui Zhang, Mu Nan, Weijian Mai, Jiaxu Wang, Hao Cheng, Jingkai Sun, Gang Han, Wen Zhao, Qiang Zhang, Yijie Guo, Qihao Zheng, Chunfeng Song, Xiao Li, Ping Luo, Andrew F. Luo<br>
   *ICLR 2026* [[Paper]](https://arxiv.org/abs/2510.01068) [[Project]](https://sagecao1125.github.io/GPC-Site/)<br>
@@ -143,6 +163,16 @@ Each paper is listed under its primary topic, newest first. The [website](https:
 
 ### Composing Constraints & Objectives
 
+- **AtomBFM: A Humanoid Behavior Foundation Model with Composable and Extensible Control Atoms**<br>
+  Chao Yang, Yiqing Sun, Hao Huang, Chong Yu, Zhengquan Mao, Boyang Xing, Tao Chen<br>
+  *arXiv 2026* [[Paper]](https://arxiv.org/abs/2612.42238)<br>
+  Humanoid behavior foundation model over 30 independently specifiable control atoms that pretrains a whole-body coordination prior and uses reference-free post-training to compose arbitrary target subsets online and extend to new atoms without motion demonstrations.
+
+- **Few-shot Task Learning via Compositional Concept Inference**<br>
+  Hanming Ye, Yiding Song, Yilun Du<br>
+  *NeurIPS 2026* [[Paper]](https://arxiv.org/abs/2612.06459) [[Project]](https://compositional-concepts.github.io/) [[Code]](https://github.com/DozenDucc/compositional-concept-inference)<br>
+  COIN: infers unlabeled latent task concepts from a few context demonstrations and additively composes their per-concept diffusion score predictions at inference time to solve unseen concept combinations.
+
 - **Grana: Compositional Reward Modeling for Long-Horizon Robot Manipulation**<br>
   Zi-ang Cao, Kaiyuan Zheng, Yinzhen Xu, Haonan Duan, Jiasheng Gu, Fengyuan Hu, Nan Zhu, Kun Lei, Kevin Lin, Ruijie Zheng, Shenyuan Gao, Fangqi Zhu, Zhe Zhang, Radha Poovendran, Linxi "Jim" Fan, Guanzhi Wang, Yuke Zhu<br>
   *arXiv 2026* [[Paper]](https://arxiv.org/abs/2611.24926) [[Project]](https://research.nvidia.com/labs/gear/grana/) [[Code]](https://github.com/NVlabs/Grana)<br>
@@ -174,6 +204,11 @@ Each paper is listed under its primary topic, newest first. The [website](https:
   Composes maximum-entropy policies for different objectives into a policy that satisfies all of them, on a real robot.
 
 ### Programs & Symbolic Structure
+
+- **Dataset as Policy: Generalizing Dexterity through Agentic Composition**<br>
+  Jingliang Li, Daoyuan Zhu, Jindou Jia, Jiahua Dong, Tuo An, Yuxuan Hu, Yuman Gao, Jianfei Yang<br>
+  *arXiv 2026* [[Paper]](https://arxiv.org/abs/2612.14378) [[Project]](https://jingliangli.com/DaP/)<br>
+  DaP: segments tactile bimanual demonstrations at contact transitions into a directed contact-snippet graph that a coding agent composes and adapts with stereo vision and fingertip force feedback for unseen dexterous tasks without policy training.
 
 - **Rational Inverse Reasoning: Few-Shot Imitation by Inferring Intent through Planning**<br>
   Ben Zandonati, Tomás Lozano-Pérez, Leslie Pack Kaelbling<br>
@@ -222,10 +257,20 @@ Each paper is listed under its primary topic, newest first. The [website](https:
 
 ### Modular Architectures
 
+- **Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion**<br>
+  Yoonyoung Cho, Dongjae Moon, Beomjoon Kim<br>
+  *arXiv 2026* [[Paper]](https://arxiv.org/abs/2612.45000) [[Project]](https://biham2027.github.io/)<br>
+  Bi-HAM: uses a terrain-conditioned equivariant router to compose layerwise policy weights from bilaterally shared module banks, cutting humanoid locomotion training samples by 3x and transferring to real-world multi-terrain courses.
+
 - **Compositional Scene-Task Transfer for Multi-Task Multi-Scene Robot Learning**<br>
   Zheda Mai, Ke Zhang, Yifan Li, Qianzhong Chen, Xiao Zeng, Muyuan Lin, Lu Xia, Min Sun, Wei-Lun Chao, Cheng-Hao Kuo<br>
   *arXiv 2026* [[Paper]](https://arxiv.org/abs/2612.10306)<br>
   CoSTA: additively composes task- and scene-specific LoRA adapters on a frozen vision-language-action backbone to generalize to unseen scene-task pairs and adapt to new scenes from demonstrations of a subset of tasks.
+
+- **Learning Reusable Actions from Demonstrations via Sparse Coding**<br>
+  Yeonwoo Seo, Jeongsol Kim, Yoojin Oh, Jong Chul Ye<br>
+  *arXiv 2026* [[Paper]](https://arxiv.org/abs/2612.05023)<br>
+  Learns an overcomplete dictionary of action-head LoRA adapters from unlabeled demonstrations via K-SVD-style sparse coding, recombining sparse subsets of adapters in parameter space for unseen and chained manipulation tasks.
 
 - **SARM2: Multi-Task Stage Aware Reward Modeling for Self Improving Robotic Manipulation**<br>
   Qianzhong Chen, Hau Zheng, Justin Yu, Suning Huang, Jiankai Sun, Ken Goldberg, Chuan Wen, Pieter Abbeel, Yide Shentu, Philipp Wu, Mac Schwager<br>
@@ -248,6 +293,11 @@ Each paper is listed under its primary topic, newest first. The [website](https:
   Splits policies into task modules and robot modules that can be recombined for unseen pairs.
 
 ### Benchmarks & Analysis
+
+- **Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models**<br>
+  Zhaoyang Shi, Xin Zhou, Xinzhu Dong, Miao Jin, Wuxuan Gong, Chen Wei, Xiaobo Liu, Jitong Huo, Pengbo Wang, Weiran Xu<br>
+  *arXiv 2026* [[Paper]](https://arxiv.org/abs/2612.30380)<br>
+  Four-level diagnostic study showing fine-tuned VLAs fail to recombine individually executable skills due to late stage termination, early activation of upcoming skills and sparse pretraining compositional coverage.
 
 - **Efficient Data Collection for Robotic Manipulation via Compositional Generalization**<br>
   Jensen Gao, Annie Xie, Ted Xiao, Chelsea Finn, Dorsa Sadigh<br>
